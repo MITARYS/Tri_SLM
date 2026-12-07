@@ -1,0 +1,7 @@
+fichier;date;fournisseur;categorie;sous_total;tps;tvq;total
+facture_studio.jpg;2026-12-02;STUDIO GRAPHIQUE AURORE;services;520;26;51,87;597,87
+recu_banane.jpg;2026-12-07;FRUITERIE LUNE VERTE;alimentation;1;0;0;1
+recu_cafe.jpg;2026-12-05;CAFE DU PHARE BLEU;restaurant;11,25;0,56;0,56;12,37
+recu_essence.jpg;2026-12-01;STATION ETOILE FILANTE;transport;58;2,9;2,9;63,8
+recu_librairie.jpg;2026-11-28;LIBRAIRIE PAGE BLANCHE;loisirs;34,4;1,72;1,72;37,84
+recu_quincaillerie.jpg;2026-12-03;QUINCAILLERIE BOULON D'OR;logement;37,26;1,86;1,86;40,98

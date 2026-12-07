@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+*.egg-info/
+
+# Résultats et photos de reçus : données personnelles, jamais publiées
+*.csv
+*.jpg
+*.jpeg
+*.png
+*.heic
+*.pdf
+# ... sauf les exemples fictifs
+!exemples/*.jpg
+!exemples/attendu.csv

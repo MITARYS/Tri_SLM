@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "facture-extract"
+version = "0.1.0"
+description = "Extraction locale de factures (photos/scans) en CSV avec Apple Vision ou Tesseract et Ministral via Ollama"
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.10"
+dependencies = [
+    "pydantic>=2",
+    "requests>=2",
+    "ocrmac>=1.0; sys_platform == 'darwin'",
+]
+
+[project.optional-dependencies]
+tesseract = ["pytesseract>=0.3", "pillow"]
+dev = ["pytest"]
+
+[project.scripts]
+facture-extract = "facture_extract.cli:main"
+
+[tool.setuptools]
+packages = ["facture_extract"]
