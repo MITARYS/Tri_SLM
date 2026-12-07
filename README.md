@@ -1,6 +1,6 @@
 # facture-extract
 
-Extrait les informations d'une photo ou d'un scan de facture (date, commerce, catégorie, sous-total, TPS, TVQ, total) et les écrit en **CSV**.
+Extrait les informations d'une photo ou d'un scan de facture puis les trier (date, commerce, catégorie, sous-total, TPS, TVQ, total) et les écrit en **CSV**.
 Tout tourne **en local** : l'OCR intégré à macOS (Apple Vision) lit le texte (Tesseract sur Linux/Windows), puis [Ministral 3 3B](https://ollama.com/library/ministral-3) via Ollama le range dans un schéma fixe. Aucune donnée ne quitte la machine.
 
 ## Installation
